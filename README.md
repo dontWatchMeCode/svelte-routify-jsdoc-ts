@@ -1,8 +1,7 @@
 # Svelte Routify Starter
 
 Svelte 4 with file-based routing from Routify 2, built by Vite and styled with Tailwind CSS
-and Sass. The code is plain JavaScript, type-checked through JSDoc comments with `checkJs`
-in `jsconfig.json`.
+and Sass. The code is plain JavaScript, and `jsconfig.json` enables `checkJs`.
 
 ## Run
 
