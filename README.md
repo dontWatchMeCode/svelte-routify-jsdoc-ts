@@ -18,3 +18,7 @@ npm run dev
 Pages are files in `src/pages`: `index.svelte` serves `/`, `path/[path].svelte` serves
 `/path/<name>`, and `_fallback.svelte` is the 404 page. A new file in `src/pages` becomes a
 route on the next dev build; there is no route table to edit.
+
+## License
+
+Public domain under the [Unlicense](LICENSE).
